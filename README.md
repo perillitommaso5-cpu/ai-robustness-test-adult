@@ -61,7 +61,7 @@ Only some types of disturbance tested; the cause of the empty-field effect is no
 
 ### Author
 
-**Tommaso Perilli** – QA Engineer, working toward AI quality and AI Act compliance.
+**Tommaso Perilli** – Senior Software Quality Engineer, specialised in AI system testing and EU AI Act compliance.
 
 ---
 
@@ -120,6 +120,6 @@ Solo alcuni tipi di disturbo provati; la causa dell'effetto dei campi vuoti non 
 
 ### Autore
 
-**Tommaso Perilli** – QA Engineer, in percorso verso la qualità dei sistemi AI e la conformità all'AI Act.
+**Tommaso Perilli** – Senior Software Quality Engineer, specializzato nel testing di sistemi AI e nella conformità all'AI Act.
 
 **Next step:** [AI Act technical file](https://github.com/perillitommaso5-cpu/ai-technical-file-credit-model), which turns these results into compliance evidence.
